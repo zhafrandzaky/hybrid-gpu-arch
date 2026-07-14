@@ -1,0 +1,29 @@
+--- /home/zyy/Backup/hybrid-gpu/backups/environment.before	2026-07-15 03:21:34.576654366 +0800
++++ /home/zyy/Backup/hybrid-gpu/backups/environment.after	2026-07-15 03:21:46.606874341 +0800
+@@ -3,7 +3,22 @@
+ #
+ # Syntax: simple "KEY=VAL" pairs on separate lines
+ #
+-LIBVA_DRIVER_NAME=nvidia
+-GBM_BACKEND=nvidia-drm
+-__GLX_VENDOR_LIBRARY_NAME=nvidia
+-NVD_BACKEND=direct
++
++# --- GPU vendor-selection variables removed 2026-07-15 ---
++# LIBVA_DRIVER_NAME=nvidia, GBM_BACKEND=nvidia-drm,
++# __GLX_VENDOR_LIBRARY_NAME=nvidia, and NVD_BACKEND=direct used to be
++# hardcoded here. They are only correct when NVIDIA is the sole GPU
++# driving the display (BIOS "Discrete" mode), and caused the SDDM greeter
++# to crash (SIGABRT on GLX context creation) when the BIOS was set to
++# Hybrid/Dynamic mode, where the Intel iGPU drives the panel instead.
++#
++# - libglvnd (GLX/EGL) and libva both auto-select the correct vendor per
++#   GPU device without any override, so those three are simply gone now.
++# - GBM has no vendor-neutral dispatch equivalent, so GBM_BACKEND is now
++#   set *conditionally* at boot by gpu-mode-detect.service, which writes
++#   /run/environment.d/90-gpu-mode.conf based on detected GPU topology.
++#   See /usr/local/bin/detect-gpu-mode.sh.
++# - To force a specific application onto the NVIDIA GPU (PRIME render
++#   offload) regardless of BIOS mode, use: /usr/local/bin/nvidia-offload <cmd>
++#
++# Pre-fix backup of this file is kept under /root/gpu-hybrid-fix-<timestamp>/

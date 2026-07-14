@@ -1,0 +1,170 @@
+2026-07-15T02:56:14+08:00 archlinux kernel: Command line: initrd=\intel-ucode.img initrd=\initramfs-linux-lts.img root=PARTUUID=2e29f5d4-80da-4558-a691-d2e26e7c4810 rootflags=subvol=@ rw nvidia-drm.modeset=1 quiet loglevel=3
+2026-07-15T02:56:14+08:00 archlinux kernel: Kernel command line: initrd=\intel-ucode.img initrd=\initramfs-linux-lts.img root=PARTUUID=2e29f5d4-80da-4558-a691-d2e26e7c4810 rootflags=subvol=@ rw nvidia-drm.modeset=1 quiet loglevel=3
+2026-07-15T02:56:14+08:00 archlinux kernel: ACPI: bus type drm_connector registered
+2026-07-15T02:56:14+08:00 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+2026-07-15T02:56:14+08:00 archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+2026-07-15T02:56:14+08:00 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+2026-07-15T02:56:14+08:00 archlinux kernel: nvidia: loading out-of-tree module taints kernel.
+2026-07-15T02:56:14+08:00 archlinux kernel: nvidia: module verification failed: signature and/or required key missing - tainting kernel
+2026-07-15T02:56:14+08:00 archlinux kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 239
+2026-07-15T02:56:14+08:00 archlinux kernel: nvidia 0000:01:00.0: enabling device (0000 -> 0003)
+2026-07-15T02:56:14+08:00 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=none
+2026-07-15T02:56:14+08:00 archlinux kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  610.43.02  Release Build  (root@)  
+2026-07-15T02:56:14+08:00 archlinux systemd-modules-load[232]: Inserted module 'nvidia'
+2026-07-15T02:56:14+08:00 archlinux kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  610.43.02  Release Build  (root@)  
+2026-07-15T02:56:14+08:00 archlinux systemd-modules-load[232]: Inserted module 'nvidia_modeset'
+2026-07-15T02:56:14+08:00 archlinux systemd-modules-load[232]: Inserted module 'nvidia_uvm'
+2026-07-15T02:56:14+08:00 archlinux kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+2026-07-15T02:56:17+08:00 archlinux kernel: nvidia-modeset: nvidia-modeset: ACPI reported no NVIDIA native backlight available; attempting to use ACPI backlight.
+2026-07-15T02:56:17+08:00 archlinux kernel: nvidia-modeset: WARNING: GPU:0: Unable to read EDID for display device DP-2
+2026-07-15T02:56:17+08:00 archlinux kernel: nvidia-modeset: WARNING: GPU:0: Unable to read EDID for display device DP-2
+2026-07-15T02:56:17+08:00 archlinux systemd-modules-load[232]: Inserted module 'nvidia_drm'
+2026-07-15T02:56:17+08:00 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+2026-07-15T02:56:17+08:00 archlinux kernel: nvidia 0000:01:00.0: [drm] Cannot find any crtc or sizes
+2026-07-15T02:56:18+08:00 zyy systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] Found alderlake_s/raptorlake_s (device ID a78b) integrated display version 12.00 stepping D0
+2026-07-15T02:56:20+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input24
+2026-07-15T02:56:20+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input25
+2026-07-15T02:56:20+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input26
+2026-07-15T02:56:20+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input27
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: vgaarb: deactivate vga console
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] Using Transparent Hugepages
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/adls_dmc_ver2_01.bin (v2.1)
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GuC firmware i915/tgl_guc_70.bin version 70.49.4
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: HuC: authenticated for all workloads
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GUC: submission enabled
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GUC: SLPC enabled
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GUC: RC enabled
+2026-07-15T02:56:20+08:00 zyy kernel: mei_pxp 0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: bound 0000:00:02.0 (ops i915_pxp_tee_component_ops [i915])
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] Protected Xe Path (PXP) protected content support initialized
+2026-07-15T02:56:20+08:00 zyy kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] Skipping intel_backlight registration
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] Registered 4 planes with drm panic
+2026-07-15T02:56:20+08:00 zyy kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 2
+2026-07-15T02:56:20+08:00 zyy kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+2026-07-15T02:56:20+08:00 zyy systemd[1]: Starting Load/Save Screen Backlight Brightness of backlight:nvidia_wmi_ec_backlight...
+2026-07-15T02:56:20+08:00 zyy kernel: fbcon: i915drmfb (fb0) is primary device
+2026-07-15T02:56:20+08:00 zyy kernel: i915 0000:00:02.0: [drm] fb0: i915drmfb frame buffer device
+2026-07-15T02:56:20+08:00 zyy systemd[1]: Finished Load/Save Screen Backlight Brightness of backlight:nvidia_wmi_ec_backlight.
+2026-07-15T02:56:21+08:00 zyy systemd[1]: Starting Detect active GPU topology (Discrete vs Hybrid) and set GBM_BACKEND accordingly...
+2026-07-15T02:56:21+08:00 zyy gpu-mode-detect[712]: Detected GPU mode: hybrid (wrote /run/environment.d/90-gpu-mode.conf)
+2026-07-15T02:56:21+08:00 zyy detect-gpu-mode.sh[696]: gpu-mode-detect: mode=hybrid file=/run/environment.d/90-gpu-mode.conf
+2026-07-15T02:56:21+08:00 zyy systemd[1]: Finished Detect active GPU topology (Discrete vs Hybrid) and set GBM_BACKEND accordingly.
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Initializing...
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Starting...
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Logind interface found
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Adding new display...
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Loaded empty theme configuration
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Xauthority path: "/run/sddm/xauth_TNHieQ"
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Using VT 2
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Display server starting...
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Writing cookie to "/run/sddm/xauth_TNHieQ"
+2026-07-15T02:56:22+08:00 zyy sddm[756]: Running: /usr/bin/X -nolisten tcp -background none -seat seat0 vt2 -auth /run/sddm/xauth_TNHieQ -noreset -displayfd 16
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Setting default cursor
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Could not setup default cursor
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Running display setup script  "/usr/share/sddm/scripts/Xsetup"
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Display server started.
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Socket server starting...
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Socket server started.
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Loading theme configuration from "/usr/share/sddm/themes/ii-pixel/theme.conf"
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Greeter starting...
+2026-07-15T02:56:23+08:00 zyy sddm-helper[791]: [PAM] Starting...
+2026-07-15T02:56:23+08:00 zyy sddm-helper[791]: [PAM] Authenticating...
+2026-07-15T02:56:23+08:00 zyy sddm-helper[791]: [PAM] returning.
+2026-07-15T02:56:23+08:00 zyy sddm-helper[791]: pam_unix(sddm-greeter:session): session opened for user sddm(uid=961) by (uid=0)
+2026-07-15T02:56:23+08:00 zyy systemd-logind[697]: New session 'c1' of user 'sddm' with class 'greeter' and type 'x11'.
+2026-07-15T02:56:23+08:00 zyy (systemd)[797]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[] user=[sddm] ruser=[<unknown>] rhost=[<unknown>]
+2026-07-15T02:56:23+08:00 zyy (systemd)[797]: pam_unix(systemd-user:session): session opened for user sddm(uid=961) by sddm(uid=0)
+2026-07-15T02:56:23+08:00 zyy systemd-logind[697]: New session '1' of user 'sddm' with class 'manager-early' and type 'unspecified'.
+2026-07-15T02:56:23+08:00 zyy systemd[1]: Started Session c1 of User sddm.
+2026-07-15T02:56:23+08:00 zyy sddm-helper[791]: Writing cookie to "/tmp/xauth_vjatUk"
+2026-07-15T02:56:23+08:00 zyy sddm-helper[791]: Starting X11 session: "" "/usr/bin/sddm-greeter-qt6 --socket /tmp/sddm-:0-ZBKrVF --theme /usr/share/sddm/themes/ii-pixel"
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Greeter session started successfully
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: High-DPI autoscaling Enabled
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/local/share/wayland-sessions/niri.desktop"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/share/wayland-sessions/niri.desktop"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/local/share/wayland-sessions/plasma.desktop"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/share/wayland-sessions/plasma.desktop"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/local/share/xsessions/plasmax11.desktop"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/share/xsessions/plasmax11.desktop"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Loading theme configuration from "/usr/share/sddm/themes/ii-pixel/theme.conf"
+2026-07-15T02:56:23+08:00 zyy sddm-greeter-qt6[806]: Connected to the daemon.
+2026-07-15T02:56:23+08:00 zyy sddm[756]: Message received from greeter: Connect
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: Loading file:///usr/share/sddm/themes/ii-pixel/Main.qml...
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: Adding view for "eDP-2" QRect(0,0 1920x1080)
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: file:///usr/share/sddm/themes/ii-pixel/Main.qml:246:21: QML Image: Cannot open: file:///home/zyy/.face
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: file:///usr/share/sddm/themes/ii-pixel/Main.qml:254:21: QML Image: Cannot open: file:///var/lib/AccountsService/icons/zyy
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: Message received from daemon: Capabilities
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: Message received from daemon: HostName
+2026-07-15T02:56:24+08:00 zyy sddm-greeter-qt6[806]: file:///usr/share/sddm/themes/ii-pixel/Main.qml:262:21: QML Image: Cannot open: file:///usr/share/sddm/themes/ii-pixel/assets/user-face.png
+2026-07-15T02:56:28+08:00 zyy sddm-greeter-qt6[806]: Reading from "/usr/share/wayland-sessions/niri.desktop"
+2026-07-15T02:56:28+08:00 zyy sddm[756]: Message received from greeter: Login
+2026-07-15T02:56:28+08:00 zyy sddm[756]: Reading from "/usr/share/wayland-sessions/niri.desktop"
+2026-07-15T02:56:28+08:00 zyy sddm[756]: Session "/usr/share/wayland-sessions/niri.desktop" selected, command: "niri-session" for VT 1
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: [PAM] Starting...
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: [PAM] Authenticating...
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: [PAM] Preparing to converse...
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: [PAM] Conversation with 1 messages
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: gkr-pam: unable to locate daemon control file
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: [PAM] returning.
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: gkr-pam: stashed password to try later in open session
+2026-07-15T02:56:28+08:00 zyy sddm[756]: Authentication for user  "zyy"  successful
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: pam_unix(sddm:session): session opened for user zyy(uid=1000) by zyy(uid=0)
+2026-07-15T02:56:28+08:00 zyy sddm-greeter-qt6[806]: Message received from daemon: LoginSucceeded
+2026-07-15T02:56:28+08:00 zyy systemd-logind[697]: New session '2' of user 'zyy' with class 'user' and type 'wayland'.
+2026-07-15T02:56:28+08:00 zyy sddm-helper[791]: [PAM] Closing session
+2026-07-15T02:56:28+08:00 zyy sddm-helper[791]: pam_unix(sddm-greeter:session): session closed for user sddm
+2026-07-15T02:56:28+08:00 zyy sddm-helper[791]: [PAM] Ended.
+2026-07-15T02:56:28+08:00 zyy sddm[756]: Auth: sddm-helper exited successfully
+2026-07-15T02:56:28+08:00 zyy sddm[756]: Greeter stopped. SDDM::Auth::HELPER_SUCCESS
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: gkr-pam: unlocked login keyring
+2026-07-15T02:56:28+08:00 zyy sddm-helper[839]: Starting Wayland user session: "/usr/share/sddm/scripts/wayland-session" "niri-session"
+2026-07-15T02:56:28+08:00 zyy sddm-helper[867]: Jumping to VT 1
+2026-07-15T02:56:28+08:00 zyy sddm-helper[867]: VT mode didn't need to be fixed
+2026-07-15T02:56:29+08:00 zyy sddm[756]: Session started true
+2026-07-15T02:56:29+08:00 zyy systemd[848]: Starting A scrollable-tiling Wayland compositor...
+2026-07-15T02:56:29+08:00 zyy niri[913]: 2026-07-14T18:56:29.865360Z  INFO niri: starting version 26.04 (8ed0da4)
+2026-07-15T02:56:29+08:00 zyy niri[913]: 2026-07-14T18:56:29.893357Z DEBUG niri_config: loaded config from "/home/zyy/.config/niri/config.kdl"
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.003487Z  INFO niri::backend::tty: using as the render node: "/dev/dri/renderD129"
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.035506Z DEBUG niri::backend::tty: adding device: 57858 "/dev/dri/card2"
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.035521Z DEBUG niri::backend::tty: this is the primary node
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.055703Z DEBUG niri::backend::tty: got render node: renderD129
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.055714Z DEBUG niri::backend::tty: initializing the primary renderer
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.283388Z DEBUG niri::backend::tty: device changed: 57858
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.332621Z DEBUG niri::backend::tty: new connector: eDP-2 "AU Optronics 0x7EAD 0x00007EAD"
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.332780Z DEBUG niri::backend::tty: connecting connector: eDP-2
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.332789Z DEBUG niri::backend::tty: picking mode: Mode { name: "1920x1080", clock: 341900, size: (1920, 1080), hsync: (1968, 2000, 2103), vsync: (1090, 1095, 1129), hskew: 0, vscan: 0, vrefresh: 144, mode_type: ModeTypeFlags(PREFERRED | DRIVER) }
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.341102Z DEBUG niri::niri: putting output eDP-2 at x=0 y=0
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.341120Z DEBUG niri::backend::tty: adding device: 57857 "/dev/dri/card1"
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.352943Z DEBUG niri::backend::tty: got render node: renderD128
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.352977Z DEBUG niri::backend::tty: device changed: 57857
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.354506Z  INFO niri: listening on Wayland socket: wayland-1
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.354510Z  INFO niri: IPC listening on: /run/user/1000/niri.wayland-1.913.sock
+2026-07-15T02:56:30+08:00 zyy niri[913]: 2026-07-14T18:56:30.360352Z  INFO niri: listening on X11 socket: :1
+2026-07-15T02:56:30+08:00 zyy systemd[848]: Started A scrollable-tiling Wayland compositor.
+2026-07-15T02:56:30+08:00 zyy systemd[848]: Started app-niri-bash-962.scope.
+2026-07-15T02:56:30+08:00 zyy systemd[848]: Started app-niri-bash-965.scope.
+2026-07-15T02:56:30+08:00 zyy systemd[848]: Started app-niri-bash-972.scope.
+2026-07-15T02:56:30+08:00 zyy systemd[848]: Started app-niri-polkit\x2dgnome\x2dauthentication\x2dagent\x2d1-968.scope.
+2026-07-15T02:56:32+08:00 zyy inir[977]:   INFO qml: CompositorService: Detected Niri with socket: /run/user/1000/niri.wayland-1.913.sock
+2026-07-15T02:56:32+08:00 zyy niri[913]: 2026-07-14T18:56:32.477554Z DEBUG niri::utils::xwayland::satellite: connection to X11 abstract socket; spawning xwayland-satellite
+2026-07-15T02:56:33+08:00 zyy inir[977]:   INFO qml: NiriService: Loaded 1 outputs
+2026-07-15T02:56:34+08:00 zyy inir[977]:   WARN qml: [NiriKeybinds] Parser failed (exit 2), using defaults
+2026-07-15T02:56:34+08:00 zyy inir[977]:   WARN qml: [NiriKeybinds] get-binds failed (exit 2), niri-config.py may not support get-binds yet
+2026-07-15T02:56:38+08:00 zyy (sd-pam)[799]: pam_unix(systemd-user:session): session closed for user sddm
+2026-07-15T02:56:39+08:00 zyy systemd[848]: Started app-niri-inir-4311.scope.
+2026-07-15T02:56:40+08:00 zyy systemd[848]: Started app-niri-inir-4417.scope.
+2026-07-15T02:56:42+08:00 zyy systemd[848]: Started app-niri-inir-4515.scope.
+2026-07-15T02:56:45+08:00 zyy systemd[848]: Started app-niri-inir-4561.scope.
+2026-07-15T02:56:46+08:00 zyy systemd[848]: app-niri-inir-4311.scope: Consumed 347ms CPU time over 6.947s wall clock time, 187.7M memory peak.
+2026-07-15T02:56:46+08:00 zyy systemd[848]: Started app-niri-inir-4612.scope.
+2026-07-15T02:56:46+08:00 zyy systemd[848]: app-niri-inir-4417.scope: Consumed 273ms CPU time over 5.899s wall clock time, 122.9M memory peak.
+2026-07-15T02:56:47+08:00 zyy systemd[848]: Started app-niri-inir-4663.scope.
+2026-07-15T02:56:49+08:00 zyy systemd[848]: Started app-niri-inir-4707.scope.
+2026-07-15T02:56:51+08:00 zyy systemd[848]: Started app-niri-inir-5462.scope.
+2026-07-15T02:56:52+08:00 zyy systemd[848]: Started app-niri-inir-5564.scope.
+2026-07-15T03:11:34+08:00 zyy systemd[848]: Started app-niri-nautilus-11108.scope.
+2026-07-15T03:11:39+08:00 zyy systemd[848]: Started app-niri-inir-11222.scope.
+2026-07-15T03:15:06+08:00 zyy systemd[848]: Started app-niri-inir-12336.scope.

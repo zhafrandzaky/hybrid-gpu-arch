@@ -1,0 +1,4 @@
+036a35810c7a53cde7d22632ed60d5812f2dab97ab99152f0e83ee0e6d9deb00  /usr/local/bin/detect-gpu-mode.sh
+1c391000d82e141b4c07615dfb3f8d2a66d715af093345f6c2f955401441e4c9  /usr/local/bin/nvidia-offload
+e648b4b955ca2a6088c947004df667c822d5a5d912aef6eed1e313d8bd73b0b4  /etc/systemd/system/gpu-mode-detect.service
+2310f656762bdf3662c587197528becbdebca7b6bfa7f02064c20b30d34a756a  /etc/environment

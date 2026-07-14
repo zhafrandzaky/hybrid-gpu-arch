@@ -1,0 +1,235 @@
+2026-07-15T01:45:37+08:00 archlinux kernel: Command line: initrd=\intel-ucode.img initrd=\initramfs-linux-lts.img root=PARTUUID=2e29f5d4-80da-4558-a691-d2e26e7c4810 rootflags=subvol=@ rw nvidia-drm.modeset=1 quiet loglevel=3
+2026-07-15T01:45:37+08:00 archlinux kernel: Kernel command line: initrd=\intel-ucode.img initrd=\initramfs-linux-lts.img root=PARTUUID=2e29f5d4-80da-4558-a691-d2e26e7c4810 rootflags=subvol=@ rw nvidia-drm.modeset=1 quiet loglevel=3
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0], AE_NOT_FOUND (20250807/dswload2-162)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS01._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS01._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS02._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS02._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS03._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS03._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS04._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS04._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS05._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS05._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS06._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS06._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS07._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS07._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS08._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS08._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS09._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS09._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS10._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS10._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS11._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS11._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS12._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS12._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS13._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS13._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS14._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS14._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS01._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS01._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS02._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS02._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS03._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS03._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS04._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS04._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS05._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS05._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS06._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS06._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS07._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS07._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS08._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS08._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS09._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS09._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS10._UPC], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.SS10._PLD], AE_ALREADY_EXISTS (20250807/dswload2-326)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20250807/psobject-220)
+2026-07-15T01:45:37+08:00 archlinux kernel: ACPI: bus type drm_connector registered
+2026-07-15T01:45:37+08:00 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+2026-07-15T01:45:37+08:00 archlinux kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+2026-07-15T01:45:37+08:00 archlinux kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+2026-07-15T01:45:37+08:00 archlinux kernel: RAS: Correctable Errors collector initialized.
+2026-07-15T01:45:37+08:00 archlinux kernel: nvidia: loading out-of-tree module taints kernel.
+2026-07-15T01:45:37+08:00 archlinux kernel: nvidia: module verification failed: signature and/or required key missing - tainting kernel
+2026-07-15T01:45:37+08:00 archlinux kernel: nvidia-nvlink: Nvlink Core is being initialized, major device number 239
+2026-07-15T01:45:37+08:00 archlinux kernel: nvidia 0000:01:00.0: enabling device (0000 -> 0003)
+2026-07-15T01:45:37+08:00 archlinux kernel: nvidia 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=none
+2026-07-15T01:45:37+08:00 archlinux kernel: NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  610.43.02  Release Build  (root@)  
+2026-07-15T01:45:37+08:00 archlinux systemd-modules-load[239]: Inserted module 'nvidia'
+2026-07-15T01:45:37+08:00 archlinux kernel: nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  610.43.02  Release Build  (root@)  
+2026-07-15T01:45:37+08:00 archlinux systemd-modules-load[239]: Inserted module 'nvidia_modeset'
+2026-07-15T01:45:37+08:00 archlinux systemd-modules-load[239]: Inserted module 'nvidia_uvm'
+2026-07-15T01:45:37+08:00 archlinux kernel: [drm] [nvidia-drm] [GPU ID 0x00000100] Loading driver
+2026-07-15T01:45:40+08:00 archlinux kernel: NVRM: GPU0 nvAssertOkFailedNoLog: Assertion failed: Invalid data passed [NV_ERR_INVALID_DATA] (0x00000025) returned from PlatformRequestHandler failed to get target temp from SBIOS @ platform_request_handler_ctrl.c:2174
+2026-07-15T01:45:40+08:00 archlinux kernel: NVRM: GPU0 nvAssertOkFailedNoLog: Assertion failed: Invalid data passed [NV_ERR_INVALID_DATA] (0x00000025) returned from PlatformRequestHandler failed to get platform power mode from SBIOS @ platform_request_handler_ctrl.c:2117
+2026-07-15T01:45:40+08:00 archlinux kernel: nvidia-modeset: nvidia-modeset: ACPI reported no NVIDIA native backlight available; attempting to use ACPI backlight.
+2026-07-15T01:45:40+08:00 archlinux kernel: nvidia-modeset: WARNING: GPU:0: Unable to read EDID for display device DP-2
+2026-07-15T01:45:40+08:00 archlinux kernel: nvidia-modeset: WARNING: GPU:0: Unable to read EDID for display device DP-2
+2026-07-15T01:45:40+08:00 archlinux kernel: [drm] Initialized nvidia-drm 0.0.0 for 0000:01:00.0 on minor 1
+2026-07-15T01:45:40+08:00 archlinux kernel: nvidia 0000:01:00.0: [drm] Cannot find any crtc or sizes
+2026-07-15T01:45:40+08:00 archlinux systemd-modules-load[239]: Inserted module 'nvidia_drm'
+2026-07-15T01:45:41+08:00 zyy systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+2026-07-15T01:45:42+08:00 zyy kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+2026-07-15T01:45:42+08:00 zyy kernel: cfg80211: failed to load regulatory.db
+2026-07-15T01:45:42+08:00 zyy kernel: RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+2026-07-15T01:45:42+08:00 zyy systemd[1]: Starting Load/Save Screen Backlight Brightness of backlight:nvidia_wmi_ec_backlight...
+2026-07-15T01:45:43+08:00 zyy systemd[1]: Finished Load/Save Screen Backlight Brightness of backlight:nvidia_wmi_ec_backlight.
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] Found alderlake_s/raptorlake_s (device ID a78b) integrated display version 12.00 stepping D0
+2026-07-15T01:45:43+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input27
+2026-07-15T01:45:43+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input28
+2026-07-15T01:45:43+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input29
+2026-07-15T01:45:43+08:00 zyy kernel: input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card0/input30
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: vgaarb: deactivate vga console
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] Using Transparent Hugepages
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] Finished loading DMC firmware i915/adls_dmc_ver2_01.bin (v2.1)
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GuC firmware i915/tgl_guc_70.bin version 70.49.4
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: HuC: authenticated for all workloads
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GUC: submission enabled
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GUC: SLPC enabled
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] GT0: GUC: RC enabled
+2026-07-15T01:45:43+08:00 zyy kernel: mei_pxp 0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: bound 0000:00:02.0 (ops i915_pxp_tee_component_ops [i915])
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] Protected Xe Path (PXP) protected content support initialized
+2026-07-15T01:45:43+08:00 zyy kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] Skipping intel_backlight registration
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] Registered 4 planes with drm panic
+2026-07-15T01:45:43+08:00 zyy kernel: [drm] Initialized i915 1.6.0 for 0000:00:02.0 on minor 2
+2026-07-15T01:45:43+08:00 zyy kernel: snd_hda_intel 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [i915])
+2026-07-15T01:45:43+08:00 zyy kernel: fbcon: i915drmfb (fb0) is primary device
+2026-07-15T01:45:43+08:00 zyy kernel: i915 0000:00:02.0: [drm] fb0: i915drmfb frame buffer device
+2026-07-15T01:45:44+08:00 zyy NetworkManager[673]: <warn>  [1784051144.9072] device (p2p-dev-wlp0s20f3): error setting IPv4 forwarding to '0': Resource temporarily unavailable
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Initializing...
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Starting...
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Logind interface found
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Adding new display...
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Loaded empty theme configuration
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Xauthority path: "/run/sddm/xauth_URVzOA"
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Using VT 2
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Display server starting...
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Writing cookie to "/run/sddm/xauth_URVzOA"
+2026-07-15T01:45:44+08:00 zyy sddm[738]: Running: /usr/bin/X -nolisten tcp -background none -seat seat0 vt2 -auth /run/sddm/xauth_URVzOA -noreset -displayfd 16
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Setting default cursor
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Could not setup default cursor
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Running display setup script  "/usr/share/sddm/scripts/Xsetup"
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Display server started.
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Socket server starting...
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Socket server started.
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Loading theme configuration from "/usr/share/sddm/themes/ii-pixel/theme.conf"
+2026-07-15T01:45:46+08:00 zyy sddm[738]: Greeter starting...
+2026-07-15T01:45:46+08:00 zyy sddm-helper[771]: [PAM] Starting...
+2026-07-15T01:45:46+08:00 zyy sddm-helper[771]: [PAM] Authenticating...
+2026-07-15T01:45:46+08:00 zyy sddm-helper[771]: [PAM] returning.
+2026-07-15T01:45:46+08:00 zyy sddm-helper[771]: pam_unix(sddm-greeter:session): session opened for user sddm(uid=961) by (uid=0)
+2026-07-15T01:45:46+08:00 zyy systemd-logind[674]: New session 'c1' of user 'sddm' with class 'greeter' and type 'x11'.
+2026-07-15T01:45:47+08:00 zyy dbus-broker-launch[666]: Activation request for 'org.freedesktop.home1' failed: The systemd unit 'dbus-org.freedesktop.home1.service' could not be found.
+2026-07-15T01:45:47+08:00 zyy (systemd)[777]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[] user=[sddm] ruser=[<unknown>] rhost=[<unknown>]
+2026-07-15T01:45:47+08:00 zyy (systemd)[777]: pam_unix(systemd-user:session): session opened for user sddm(uid=961) by sddm(uid=0)
+2026-07-15T01:45:47+08:00 zyy systemd-logind[674]: New session '1' of user 'sddm' with class 'manager-early' and type 'unspecified'.
+2026-07-15T01:45:47+08:00 zyy systemd[1]: Started Session c1 of User sddm.
+2026-07-15T01:45:47+08:00 zyy sddm-helper[771]: Writing cookie to "/tmp/xauth_CLeADy"
+2026-07-15T01:45:47+08:00 zyy sddm-helper[771]: Starting X11 session: "" "/usr/bin/sddm-greeter-qt6 --socket /tmp/sddm-:0-xEWaZS --theme /usr/share/sddm/themes/ii-pixel"
+2026-07-15T01:45:47+08:00 zyy sddm[738]: Greeter session started successfully
+2026-07-15T01:45:47+08:00 zyy NetworkManager[673]: <info>  [1784051147.4117] dhcp4 (enp7s0): activation: beginning transaction (timeout in 45 seconds)
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: High-DPI autoscaling Enabled
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Reading from "/usr/local/share/wayland-sessions/niri.desktop"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Reading from "/usr/share/wayland-sessions/niri.desktop"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Reading from "/usr/local/share/wayland-sessions/plasma.desktop"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Reading from "/usr/share/wayland-sessions/plasma.desktop"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Reading from "/usr/local/share/xsessions/plasmax11.desktop"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Reading from "/usr/share/xsessions/plasmax11.desktop"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Loading theme configuration from "/usr/share/sddm/themes/ii-pixel/theme.conf"
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Connected to the daemon.
+2026-07-15T01:45:47+08:00 zyy sddm[738]: Message received from greeter: Connect
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: QGLXContext: Failed to create dummy context
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Loading file:///usr/share/sddm/themes/ii-pixel/Main.qml...
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: failed to acquire GL context to resolve capabilities, using defaults..
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Adding view for "eDP-2" QRect(0,0 1920x1080)
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: QRhiGles2: Failed to create temporary context
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: QRhiGles2: Failed to create context
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Failed to create RHI (backend 2)
+2026-07-15T01:45:47+08:00 zyy sddm-greeter-qt6[786]: Failed to initialize graphics backend for OpenGL.
+2026-07-15T01:45:47+08:00 zyy systemd-coredump[793]: Process 786 (sddm-greeter-qt) of user 961 terminated abnormally with signal 6/ABRT, processing...
+2026-07-15T01:45:47+08:00 zyy systemd-coredump[795]: Process 786 (sddm-greeter-qt) of user 961 dumped core.
+                                                     #20 0x0000558c0cbab284 n/a (sddm-greeter-qt6 + 0x18284)
+                                                     #23 0x0000558c0cbab9a5 n/a (sddm-greeter-qt6 + 0x189a5)
+2026-07-15T01:45:47+08:00 zyy sddm-helper[771]: [PAM] Closing session
+2026-07-15T01:45:47+08:00 zyy sddm-helper[771]: pam_unix(sddm-greeter:session): session closed for user sddm
+2026-07-15T01:45:47+08:00 zyy sddm-helper[771]: [PAM] Ended.
+2026-07-15T01:45:47+08:00 zyy sddm[738]: Auth: sddm-helper exited with 6
+2026-07-15T01:45:47+08:00 zyy sddm[738]: Greeter stopped. SDDM::Auth::HelperExitStatus(6)
+2026-07-15T01:45:48+08:00 zyy NetworkManager[673]: <info>  [1784051148.8133] dhcp4 (wlp0s20f3): activation: beginning transaction (timeout in 45 seconds)
+2026-07-15T01:45:49+08:00 zyy dbus-broker-launch[666]: Activation request for 'org.freedesktop.resolve1' failed: The systemd unit 'dbus-org.freedesktop.resolve1.service' could not be found.
+2026-07-15T01:45:49+08:00 zyy NetworkManager[673]: <info>  [1784051149.3374] dhcp6 (enp7s0): activation: beginning transaction (timeout in 45 seconds)
+2026-07-15T01:45:58+08:00 zyy (sd-pam)[779]: pam_unix(systemd-user:session): session closed for user sddm
+2026-07-15T01:46:11+08:00 zyy sddm[738]: Signal received: SIGTERM
+2026-07-15T01:46:11+08:00 zyy sddm[738]: Socket server stopping...
+2026-07-15T01:46:11+08:00 zyy sddm[738]: Socket server stopped.
+2026-07-15T01:46:11+08:00 zyy sddm[738]: Display server stopping...
+2026-07-15T01:46:14+08:00 zyy sddm[738]: Display server stopped.
+2026-07-15T01:46:14+08:00 zyy sddm[738]: Running display stop script  QList("/usr/share/sddm/scripts/Xstop")
+2026-07-15T01:46:14+08:00 zyy systemd[1]: sddm.service: Deactivated successfully.
+2026-07-15T01:46:14+08:00 zyy systemd[1]: sddm.service: Consumed 1.894s CPU time over 29.131s wall clock time, 396.8M memory peak.
+2026-07-15T01:46:14+08:00 zyy NetworkManager[673]: <info>  [1784051174.1159] dhcp4 (enp7s0): activation: beginning transaction (timeout in 45 seconds)
+2026-07-15T01:46:14+08:00 zyy dbus-broker-launch[666]: Activation request for 'org.freedesktop.nm_dispatcher' failed.
+2026-07-15T01:46:14+08:00 zyy NetworkManager[673]: <warn>  [1784051174.1612] dispatcher: (13) failed (after 0.005 sec): Could not activate remote peer 'org.freedesktop.nm_dispatcher': activation request failed: unit is invalid
+2026-07-15T01:46:14+08:00 zyy NetworkManager[673]: <info>  [1784051174.1618] dhcp4 (wlp0s20f3): activation: beginning transaction (timeout in 45 seconds)
+2026-07-15T01:46:14+08:00 zyy wpa_supplicant[727]: nl80211: send_event_marker failed: Source based routing not supported
+2026-07-15T01:46:14+08:00 zyy dbus-broker-launch[666]: Activation request for 'org.freedesktop.nm_dispatcher' failed.
+2026-07-15T01:46:14+08:00 zyy systemd[1]: Stopping Load/Save Screen Backlight Brightness of backlight:nvidia_wmi_ec_backlight...
+2026-07-15T01:46:14+08:00 zyy systemd[1]: systemd-backlight@backlight:nvidia_wmi_ec_backlight.service: Deactivated successfully.
+2026-07-15T01:46:14+08:00 zyy systemd[1]: Stopped Load/Save Screen Backlight Brightness of backlight:nvidia_wmi_ec_backlight.

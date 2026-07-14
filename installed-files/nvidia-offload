@@ -1,0 +1,14 @@
+#!/bin/sh
+# PRIME render offload wrapper: runs a single command on the NVIDIA GPU
+# regardless of which GPU is currently driving the display (Discrete or
+# Hybrid BIOS mode). This is the standard Arch Wiki PRIME pattern, and is
+# the correct home for these variables — they must never be forced
+# globally (see /etc/environment for why).
+#
+# Usage: nvidia-offload glxgears
+#        nvidia-offload steam
+export __NV_PRIME_RENDER_OFFLOAD=1
+export __NV_PRIME_RENDER_OFFLOAD_PROVIDER=NVIDIA-G0
+export __GLX_VENDOR_LIBRARY_NAME=nvidia
+export __VK_LAYER_NV_optimus=NVIDIA_only
+exec "$@"

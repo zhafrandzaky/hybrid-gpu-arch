@@ -1,0 +1,13 @@
+[Unit]
+Description=Detect active GPU topology (Discrete vs Hybrid) and set GBM_BACKEND accordingly
+Documentation=https://wiki.archlinux.org/title/PRIME
+After=systemd-udevd.service
+Before=systemd-user-sessions.service display-manager.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/detect-gpu-mode.sh
+
+[Install]
+WantedBy=multi-user.target

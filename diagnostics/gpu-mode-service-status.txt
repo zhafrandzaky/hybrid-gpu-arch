@@ -1,0 +1,14 @@
+● gpu-mode-detect.service - Detect active GPU topology (Discrete vs Hybrid) and set GBM_BACKEND accordingly
+     Loaded: loaded (/etc/systemd/system/gpu-mode-detect.service; enabled; preset: disabled)
+     Active: active (exited) since Wed 2026-07-15 02:56:21 WITA; 24min ago
+ Invocation: 56a95a29a4ff44998e82e2889c331191
+       Docs: https://wiki.archlinux.org/title/PRIME
+    Process: 696 ExecStart=/usr/local/bin/detect-gpu-mode.sh (code=exited, status=0/SUCCESS)
+   Main PID: 696 (code=exited, status=0/SUCCESS)
+   Mem peak: 4.2M
+        CPU: 19ms
+
+Jul 15 02:56:21 zyy systemd[1]: Starting Detect active GPU topology (Discrete vs Hybrid) and set GBM_BACKEND accordingly...
+Jul 15 02:56:21 zyy gpu-mode-detect[712]: Detected GPU mode: hybrid (wrote /run/environment.d/90-gpu-mode.conf)
+Jul 15 02:56:21 zyy detect-gpu-mode.sh[696]: gpu-mode-detect: mode=hybrid file=/run/environment.d/90-gpu-mode.conf
+Jul 15 02:56:21 zyy systemd[1]: Finished Detect active GPU topology (Discrete vs Hybrid) and set GBM_BACKEND accordingly.

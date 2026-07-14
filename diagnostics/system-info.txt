@@ -1,0 +1,25 @@
+=== uname -a ===
+Linux zyy 6.18.36-1-lts #1 SMP PREEMPT_DYNAMIC Fri, 19 Jun 2026 12:22:16 +0000 x86_64 GNU/Linux
+
+=== /proc/cmdline ===
+initrd=\intel-ucode.img initrd=\initramfs-linux-lts.img root=PARTUUID=2e29f5d4-80da-4558-a691-d2e26e7c4810 rootflags=subvol=@ rw nvidia-drm.modeset=1 quiet loglevel=3
+
+=== NVIDIA driver version ===
+NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  610.43.02  Release Build  (root@)  
+GCC version:  gcc version 16.1.1 20260430 (GCC) 
+
+=== dkms status ===
+nvidia/610.43.02, 6.18.36-1-lts, x86_64: installed
+
+=== relevant package versions ===
+mesa 1:26.1.3-2
+vulkan-icd-loader 1.4.350.1-1
+nvidia-open-dkms 610.43.02-2
+nvidia-utils 610.43.02-2
+niri 26.04-1
+sddm 0.21.0-7
+egl-wayland 4:1.1.21-1
+libva 2.23.0-1
+libva-nvidia-driver 0.0.17-1
+linux-lts 6.18.36-1
+systemd 261-1

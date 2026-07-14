@@ -1,0 +1,25 @@
+● niri.service - A scrollable-tiling Wayland compositor
+     Loaded: loaded (/usr/lib/systemd/user/niri.service; static)
+     Active: active (running) since Wed 2026-07-15 02:56:30 WITA; 24min ago
+ Invocation: d806131cc4904d888b30ee6c13858d41
+   Main PID: 913 (niri)
+      Tasks: 34 (limit: 13702)
+     Memory: 221.4M (peak: 285.3M, swap: 2.6M, swap peak: 2.6M, zswap: 437.4K)
+        CPU: 1min 31.343s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/session.slice/niri.service
+             ├─ 913 niri --session
+             ├─ 973 wl-paste --type text --watch cliphist store
+             ├─ 975 wl-paste --type image --watch cliphist store
+             ├─1266 xwayland-satellite :1 -listenfd 132 -listenfd 69
+             └─1267 Xwayland :1 -listenfd 132 -listenfd 69 -rootless -force-xrandr-emulation -wm 7 -displayfd 8 -audit 1 -verbose 0
+
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.332789Z DEBUG niri::backend::tty: picking mode: Mode { name: "1920x1080", clock: 341900, size: (1920, 1080), hsync: (1968, 2000, 2103), vsync: (1090, 1095, 1129), hskew: 0, vscan: 0, vrefresh: 144, mode_type: ModeTypeFlags(PREFERRED | DRIVER) }
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.341102Z DEBUG niri::niri: putting output eDP-2 at x=0 y=0
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.341120Z DEBUG niri::backend::tty: adding device: 57857 "/dev/dri/card1"
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.352943Z DEBUG niri::backend::tty: got render node: renderD128
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.352977Z DEBUG niri::backend::tty: device changed: 57857
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.354506Z  INFO niri: listening on Wayland socket: wayland-1
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.354510Z  INFO niri: IPC listening on: /run/user/1000/niri.wayland-1.913.sock
+Jul 15 02:56:30 zyy niri[913]: 2026-07-14T18:56:30.360352Z  INFO niri: listening on X11 socket: :1
+Jul 15 02:56:30 zyy systemd[848]: Started A scrollable-tiling Wayland compositor.
+Jul 15 02:56:32 zyy niri[913]: 2026-07-14T18:56:32.477554Z DEBUG niri::utils::xwayland::satellite: connection to X11 abstract socket; spawning xwayland-satellite

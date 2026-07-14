@@ -1,0 +1,11 @@
+=== boot_vga / vendor / driver for every PCI display-class device ===
+device:   /sys/bus/pci/devices/0000:00:02.0/
+  class:    0x030000
+  vendor:   0x8086
+  boot_vga: 1
+  driver:   /sys/bus/pci/drivers/i915
+device:   /sys/bus/pci/devices/0000:01:00.0/
+  class:    0x030000
+  vendor:   0x10de
+  boot_vga: 0
+  driver:   /sys/bus/pci/drivers/nvidia
